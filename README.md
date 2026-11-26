@@ -52,7 +52,7 @@ A Premiere Pro MCP connects your AI agent (Claude Code, Codex and other MCP apps
 | MCP | Shown in |
 |---|---|
 | [leancoderkavy/premiere-pro-mcp](https://github.com/leancoderkavy/premiere-pro-mcp) | [Claude Code can do anything in Premiere Pro now](https://www.youtube.com/watch?v=f_IlWvfDG5k) |
-| [hetpatel-11/Adobe_Premiere_Pro_MCP](https://github.com/hetpatel-11/Adobe_Premiere_Pro_MCP) | [I Fully Automated My Video Editing With AI](https://www.youtube.com/watch?v=P3zf5c96_jA) |
+| [hetpatel-11/Adobe_Premiere_Pro_MCP](https://github.com/hetpatel-11/Adobe_Premiere_Pro_MCP) | [I Fully Automated My Video Editing With AI (Beginners Guide)](https://www.youtube.com/watch?v=P3zf5c96_jA) |
 
 Pick one. Don't install both: they use the same command name (`premiere-pro-mcp`).
 
