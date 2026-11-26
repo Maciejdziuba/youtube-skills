@@ -45,6 +45,25 @@ Put that name in every `osascript` command, and pass it as the third argument to
 ~/.claude/skills/after-effects-scripting/scripts/ae-run.sh /tmp/ae "MY COMP" "<your app name>"
 ```
 
+## Free Premiere Pro MCP
+
+A Premiere Pro MCP connects your AI agent (Claude Code, Codex and other MCP apps) to Adobe Premiere Pro, so the agent can read your project and edit your timeline. You don't need to buy anything to start. These two are free and open source (MIT). I showed one in each video:
+
+| MCP | Shown in |
+|---|---|
+| [leancoderkavy/premiere-pro-mcp](https://github.com/leancoderkavy/premiere-pro-mcp) | [Claude Code can do anything in Premiere Pro now](https://www.youtube.com/watch?v=f_IlWvfDG5k) |
+| [hetpatel-11/Adobe_Premiere_Pro_MCP](https://github.com/hetpatel-11/Adobe_Premiere_Pro_MCP) | [I Fully Automated My Video Editing With AI](https://www.youtube.com/watch?v=P3zf5c96_jA) |
+
+Pick one. Don't install both: they use the same command name (`premiere-pro-mcp`).
+
+**Install.** Open a new Claude Code session and paste this prompt. Swap the link if you picked the other MCP.
+
+```text
+https://github.com/leancoderkavy/premiere-pro-mcp set this connection up for me with Claude Code. Follow the README. When it is connected, run verify_premiere_connection and make no changes to my project.
+```
+
+Your jobs: have Premiere Pro and Node.js 20.19 or newer on the same computer, restart Premiere Pro when the agent asks, and open the MCP panel in Premiere Pro (Window > Extensions).
+
 ## License
 
 MIT
